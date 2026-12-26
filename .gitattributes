@@ -1,0 +1,6 @@
+* text=auto
+.gitattributes text eol=lf
+**/romfs/** binary
+*.png binary
+*.md text eol=lf
+.ranch-night -text whitespace=cr-at-eol
